@@ -1,0 +1,1 @@
+Vercel-ready vNext build\n\nFramework Preset: Vite\nBuild Command: npm run build\nOutput Directory: dist\nRoot Directory: leave blank\n
